@@ -1,4 +1,15 @@
 :root {
+    --smartpacs-navy: #032b5e;
+    --smartpacs-blue: #032b5e;
+    --smartpacs-light-blue: rgba(3, 43, 94, 0.07);
+    --smartpacs-green: #147a4a;
+    --smartpacs-orange: #995a0a;
+    --smartpacs-red: #b42318;
+    --smartpacs-ink: #18283e;
+    --smartpacs-muted: #526174;
+    --smartpacs-border: #d7e0eb;
+    --smartpacs-page: #f3f6fb;
+    --smartpacs-surface: #ffffff;
   --font-display:
     Spline Sans, Inter, ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji,
     Segoe UI Symbol, Noto Color Emoji;
